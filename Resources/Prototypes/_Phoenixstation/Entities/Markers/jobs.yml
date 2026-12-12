@@ -1,0 +1,14 @@
+- type: entity
+  id: SpawnPointCCofficial
+  parent: SpawnPointJobBase
+  name: CentComm Official
+  suffix: Only Map CC # Ronstation: Solidifying the intent of CCOs; if ATS spawns do work, CC ones theoretically should too
+  components:
+    - type: SpawnPoint
+      job_id: CentralCommandOfficial
+    - type: Sprite
+      sprite: _Starlight/Markers/jobs.rsi
+      layers:
+        - state: green
+        - sprite: _Starlight/Mobs/Pets/k9.rsi
+          state: k9-brown

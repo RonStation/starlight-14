@@ -155,6 +155,18 @@
         Danger = 1u << 30,
         #endregion
 
+        #region Ronstation
+        /// <summary>
+        ///     Intended to grant everything normally locked behind a staff discord role.
+        /// </summary>
+        RNSLStaff = 1 << 25,
+
+        /// <summary>
+        ///     Intended to grant everything normally locked behind the mentor discord role, primarily mhelp.
+        /// </summary>
+        RNSLMentor = 1 << 26,
+        #endregion
+
         /// <summary>
         ///     Dangerous host permissions like scsi.
         /// </summary>

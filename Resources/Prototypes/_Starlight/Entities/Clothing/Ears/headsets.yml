@@ -141,29 +141,13 @@
   - type: ContainerFill
     containers:
       key_slots:
-      - EncryptionKeyExpedition
+      - EncryptionKeyCommand #Ronstation: This would mostly be an experiment, but since the Salvage Leader is the highest member of ITG's presence, it would make sense for them to co-ordinate on Command comms.
+      - EncryptionKeySalvage #Ronstation: Keeping Salvage slightly attached to the station.
       - EncryptionKeyCommon
   - type: Sprite
-    sprite: _Starlight/Clothing/Ears/Headsets/salvagelead.rsi
+    sprite: _Ronstation/Clothing/Ears/Headsets/salvlead.rsi #Ronstation: Keeping Salvage slightly attached to the station. (Unique sprites to differentiate the headsets)
   - type: Clothing
-    sprite: _Starlight/Clothing/Ears/Headsets/salvagelead.rsi
-  - type: HeadsetLoudMode
-
-- type: entity
-  parent: ClothingHeadsetCargo
-  id: ClothingHeadsetSalvage
-  name: salvager's headset
-  description: Headset used by the salvage team.
-  components:
-    - type: ContainerFill
-      containers:
-        key_slots:
-          - EncryptionKeyExpedition
-          - EncryptionKeyCommon
-    - type: Sprite
-      sprite: _Starlight/Clothing/Ears/Headsets/salvage.rsi
-    - type: Clothing
-      sprite: _Starlight/Clothing/Ears/Headsets/salvage.rsi
+    sprite: _Ronstation/Clothing/Ears/Headsets/salvlead.rsi #Ronstation
 
 - type: entity
   parent: [BaseTSFContraband, ClothingHeadset]
