@@ -4,20 +4,20 @@
   description: job-description-rd
   playTimeTracker: JobResearchDirector
   requirements:
-  - !type:RoleTimeRequirement
-    role: JobScientist
-    time: 10h # Starlight
-  - !type:RoleTimeRequirement
-    role: JobRoboticist
-    time: 5h # Starlight
-  - !type:DepartmentTimeRequirement
-    department: Science
-    time: 20h # Starlight
-  - !type:TraitsRequirement # Starlight
-    traits:
-      - Iterator
-      #- Muted Ronstation: No, we don't hate our folks with disabilities.
-    inverted: true
+    - !type:DepartmentTimeRequirement # Ronstation start
+      department: Science
+      time: 10h
+    - !type:RoleTimeRequirement
+      role: JobScientist
+      time: 2h
+    - !type:RoleTimeRequirement
+      role: JobRoboticist
+      time: 2h # Ronstation end
+    - !type:TraitsRequirement # Starlight
+      traits:
+        - Iterator
+        #- Muted Ronstation: No, we don't hate our folks with disabilities.
+      inverted: true
   weight: 10
   startingGear: ResearchDirectorGear
   icon: "JobIconResearchDirector"

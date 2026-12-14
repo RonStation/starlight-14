@@ -7,10 +7,10 @@
   requirements:
     - !type:DepartmentTimeRequirement
       department: Command
-      time: 180000 #50 hrs
+      time: 50h # Ronstation but whatever it's whitelisted
     - !type:DepartmentTimeRequirement
       department: Security
-      time: 36000 # 10h
+      time: 10h # Ronstation but whatever it's whitelisted
 #    - !type:RolesRequirement Ronstation: switch extroles to in-game whitelist
 #      proto: ExtRolesReq
     - !type:TraitsRequirement

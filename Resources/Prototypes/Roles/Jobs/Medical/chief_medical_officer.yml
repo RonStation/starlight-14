@@ -6,15 +6,21 @@
   description: job-description-cmo
   playTimeTracker: JobChiefMedicalOfficer
   requirements:
-    - !type:RoleTimeRequirement
-      role: JobChemist
-      time: 7h # Starlight
+    - !type:DepartmentTimeRequirement # Ronstation start
+      department: Medical
+      time: 10h
     - !type:RoleTimeRequirement
       role: JobMedicalDoctor
-      time: 7h # Starlight
-    - !type:DepartmentTimeRequirement
-      department: Medical
-      time: 20h # Starlight
+      time: 2h
+    - !type:RoleTimeRequirement
+      role: JobChemist
+      time: 2h
+    - !type:RoleTimeRequirement
+      role: JobParamedic
+      time: 2h
+    - !type:RoleTimeRequirement
+      role: JobSurgeon
+      time: 2h # Ronstation end
     - !type:TraitsRequirement # Starlight
       traits:
         - Iterator

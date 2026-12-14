@@ -6,7 +6,7 @@
   requirements:
   - !type:RoleTimeRequirement
     role: JobSecurityOfficer
-    time: 10h # Starlight
+    time: 2h # Ronstation
   displayWeight: 3 # Starlight
   startingGear: DetectiveGear
   icon: "JobIconDetective"

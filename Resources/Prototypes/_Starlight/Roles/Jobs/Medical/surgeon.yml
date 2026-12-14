@@ -4,9 +4,9 @@
   description: job-description-surgeon
   playTimeTracker: JobSurgeon
   requirements:
-    - !type:DepartmentTimeRequirement
-      department: Medical
-      time: 57600 #16 hrs
+    - !type:RoleTimeRequirement # Ronstation start
+      role: JobMedicalDoctor
+      time: 2h # Ronstation end
   startingGear: SurgeonGear
   icon: "JobIconSurgeon"
   supervisors: job-supervisors-cmo

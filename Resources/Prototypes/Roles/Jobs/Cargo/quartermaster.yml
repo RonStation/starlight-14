@@ -4,15 +4,18 @@
   description: job-description-qm
   playTimeTracker: JobQuartermaster
   requirements:
-    - !type:RoleTimeRequirement
-      role: JobCargoTechnician
-      time: 5h
+    - !type:DepartmentTimeRequirement # Ronstation start
+      department: Cargo
+      time: 10h
     - !type:RoleTimeRequirement
       role: JobMiningSpecialist
-      time: 5h # Starlight
-    - !type:DepartmentTimeRequirement
-      department: Cargo
-      time: 30h # Starlight
+      time: 2h
+    - !type:RoleTimeRequirement
+      role: JobMailTech
+      time: 2h
+    - !type:RoleTimeRequirement
+      role: JobCargoTechnician
+      time: 2h # Ronstation end
     - !type:TraitsRequirement # Starlight
       traits:
         - Iterator

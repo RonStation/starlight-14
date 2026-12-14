@@ -5,10 +5,10 @@
   playTimeTracker: JobSecurityCadet
   requirements:
     - !type:OverallPlaytimeRequirement
-      time: 16h # Starlight
+      time: 2h # Ronstation
     - !type:DepartmentTimeRequirement
       department: Security
-      time: 20h # Starlight
+      time: 10h # Ronstation
       inverted: true # stop playing intern if you're good at security!
   weight: -1
   startingGear: SecurityCadetGear

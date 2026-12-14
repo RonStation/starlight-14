@@ -5,7 +5,7 @@
   antagScalingSecurityWeight: 1
   playTimeTracker: JobGunnerySergeant
   requirements:
-    - !type:RoleTimeRequirement
+    - !type:RoleTimeRequirement # Ronstation: yeah im not gonna change these playtime reqs
       role: JobSecurityOfficer
       time: 15h # Starlight
     - !type:RoleTimeRequirement

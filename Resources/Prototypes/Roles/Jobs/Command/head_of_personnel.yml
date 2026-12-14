@@ -7,16 +7,19 @@
     # Starlight - we've changed basically this whole block to be service instead of captain-lite
     - !type:DepartmentTimeRequirement
       department: Civilian
-      time: 20h # Starlight
+      time: 10h # Ronstation start
+    - !type:RoleTimeRequirement
+      role: JobBartender
+      time: 2h
     - !type:RoleTimeRequirement
       role: JobBotanist
-      time: 3h
+      time: 2h
     - !type:RoleTimeRequirement
       role: JobChef
-      time: 3h
+      time: 2h
     - !type:RoleTimeRequirement
       role: JobJanitor
-      time: 3h
+      time: 2h # Ronstation end
     - !type:TraitsRequirement # Starlight
       traits:
         - Iterator

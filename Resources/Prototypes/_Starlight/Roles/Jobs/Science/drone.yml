@@ -6,6 +6,6 @@
   requirements:
     - !type:RoleTimeRequirement
       role: JobBorg
-      time: 10h
+      time: 5h # Ronstation, unsure what this job even is though
   setPreference: false
   icon: JobIconBorg

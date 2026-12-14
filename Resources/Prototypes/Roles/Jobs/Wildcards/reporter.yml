@@ -5,7 +5,7 @@
   playTimeTracker: JobReporter
   requirements: # Starlight BEGIN
     - !type:OverallPlaytimeRequirement
-      time: 4h # Starlight END
+      time: 2h # Starlight END #Ronstation time change
   startingGear: ReporterGear
   icon: "JobIconReporter"
   supervisors: job-supervisors-hop

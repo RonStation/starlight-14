@@ -6,10 +6,10 @@
   requirements:
     - !type:DepartmentTimeRequirement
       department: Science
-      time: 14400 # 4 hrs
+      time: 3h # Ronstation
     - !type:DepartmentTimeRequirement
       department: Engineering
-      time: 14400 # 4 hrs
+      time: 2h # Ronstation
   startingGear: RoboticistGear
   icon: JobIconRoboticist
   supervisors: job-supervisors-rd

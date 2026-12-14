@@ -3,6 +3,10 @@
   name: job-name-radiohost
   description: job-description-radiohost
   playTimeTracker: JobRadioHost
+  requirements: # Ronstation start
+    - !type:OverallPlaytimeRequirement
+      department: Civilian
+      time: 2h # Ronstation end
   startingGear: RadioHostGear
   icon: "JobIconRadioHost"
   supervisors: job-supervisors-hop

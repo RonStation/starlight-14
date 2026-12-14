@@ -4,15 +4,15 @@
   description: job-description-ce
   playTimeTracker: JobChiefEngineer
   requirements:
+    - !type:DepartmentTimeRequirement # Ronstation start
+      department: Engineering
+      time: 10h
     - !type:RoleTimeRequirement
       role: JobAtmosphericTechnician
-      time: 7h # Starlight
+      time: 2h
     - !type:RoleTimeRequirement
       role: JobStationEngineer
-      time: 7h # Starlight
-    - !type:DepartmentTimeRequirement
-      department: Engineering
-      time: 20h # Starlight
+      time: 2h # Ronstation end
     - !type:TraitsRequirement # Starlight
       traits:
         - Iterator

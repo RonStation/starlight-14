@@ -6,10 +6,10 @@
   requirements:
   - !type:DepartmentTimeRequirement
     department: Security
-    time: 10h
+    time: 5h # Ronstation
   - !type:RoleTimeRequirement
     role: JobDetective
-    time: 3h
+    time: 2h # Ronstation
   displayWeight: 2
   icon: "JobIconK9"
   supervisors: job-supervisors-security

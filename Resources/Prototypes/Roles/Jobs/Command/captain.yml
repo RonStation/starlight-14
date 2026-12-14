@@ -6,16 +6,16 @@
   requirements:
     - !type:DepartmentTimeRequirement
       department: Engineering
-      time: 20h # Starlight
+      time: 15h # Ronstation
     - !type:DepartmentTimeRequirement
       department: Medical
-      time: 20h # Starlight
+      time: 15h # Ronstation
     - !type:DepartmentTimeRequirement
       department: Security
-      time: 20h # Starlight
+      time: 15h # Ronstation
     - !type:DepartmentTimeRequirement
       department: Command
-      time: 25h # Starlight
+      time: 5h # Ronstation
     - !type:TraitsRequirement # Starlight
       traits:
         - Iterator

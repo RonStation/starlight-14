@@ -7,10 +7,10 @@
   requirements:
   - !type:DepartmentTimeRequirement
     department: Command
-    time: 36000 # 10h
+    time: 10h # Ronstation
   - !type:DepartmentTimeRequirement
     department: Security
-    time: 36000 # 10h
+    time: 10h # Ronstation
   - !type:TraitsRequirement # Starlight
     traits:
       - Iterator
