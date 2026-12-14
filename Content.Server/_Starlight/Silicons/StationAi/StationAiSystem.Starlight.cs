@@ -78,8 +78,16 @@ public sealed partial class StationAiSystem
             }
         }
 
-        var wasInAiHolder = TryGetStationAiHolder(removedMindEntity, out var holder);
-        var wasInAiCore = wasInAiHolder && HasComp<StationAiCoreComponent>(holder);
+        var wasInAiHolder = TryGetStationAiHolder(removedMindEntity, out _);
+        var wasInAiCore = TryGetStationAiCore(removedMindEntity, out var core);
+        if (TerminatingOrDeleted(removedMindEntity))
+        {
+            if (wasInAiHolder)
+                FreeStationAiJobSlot(args.Mind.Comp.UserId);
+
+            return;
+        }
+
         var inCryostorage = HasComp<CryostorageContainedComponent>(removedMindEntity);
         var permanentlyGhostedFromAiHolder = args.TransferEntity is { } ghostTarget
             && TryComp<GhostComponent>(ghostTarget, out var holderGhost)
@@ -92,18 +100,18 @@ public sealed partial class StationAiSystem
 
         FreeStationAiJobSlot(args.Mind.Comp.UserId);
 
-        if (!wasInAiHolder || inCryostorage)
+        if (!wasInAiCore || inCryostorage)
             return;
 
-        if (permanentlyGhostedFromAiHolder)
+        if (permanentlyGhostedFromCore)
         {
-            AnnounceStationAiStatus(removedMindEntity, holder, "station-ai-deathrattle-shutdown");
+            AnnounceStationAiStatus(removedMindEntity, core, "station-ai-deathrattle-shutdown");
             return;
         }
 
         if (!TryComp<MobStateComponent>(removedMindEntity, out var mobState)
             || mobState.CurrentState == MobState.Alive)
-            AnnounceStationAiStatus(removedMindEntity, holder, "station-ai-deathrattle-connection-lost");
+            AnnounceStationAiStatus(removedMindEntity, core, "station-ai-deathrattle-connection-lost");
     }
 
     private void ClearStationAiShunt(EntityUid entity, StationAIShuntComponent shunt)
